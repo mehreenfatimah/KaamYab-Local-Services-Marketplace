@@ -2,6 +2,8 @@
 
 KaamYab is a bilingual local-services marketplace for Pakistan. It connects customers who need nearby help with skilled workers who want local work.
 
+<img width="1294" height="1600" alt="KAAMYAB" src="https://github.com/user-attachments/assets/dd4c405f-5eef-4b8d-9fcf-dd1cd1d6bd69" />
+
 Live Demo: https://kaam-yab-local-services-marketplace.vercel.app
 
 The core marketplace flow is simple:
